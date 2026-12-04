@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e288-audit-scales-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e288-audit-scales-2026-11-25/",
+   "decision_id": "fd_96fb0113aafd41f79985c3f4",
+   "ip_flagged": 0,
+   "merkle_root": "49adddbbf9e8c3d9c2cf43c7d16d2754e3d227cde5dc4560ebfb26e5f1c301b9",
+   "seal_label": "OMEGA-000000251",
+   "seal_number": 251,
+   "sealed_at": "2026-11-25T15:50:09Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e288_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e288.verify.v1\", \"checks\": 67, \"passed\": 67, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\"}"
+  }
+ }
+}
